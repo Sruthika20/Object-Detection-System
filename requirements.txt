@@ -1,0 +1,12 @@
+tensorflow==2.10.0
+numpy==1.23.5
+opencv-python
+opencv-contrib-python
+pytesseract
+pyttsx3
+torch
+matplotlib
+protobuf==3.19.6
+Pillow==9.5.0
+Cython
+
